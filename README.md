@@ -5,7 +5,7 @@
 [![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-di.svg)](https://clojars.org/io.github.hive-agi/hive-di)
 [![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-di)](https://cljdoc.org/d/io.github.hive-agi/hive-di/CURRENT)
 [![release](https://github.com/hive-agi/hive-di/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-di/actions/workflows/release.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 <!-- /hive-badges -->
 
@@ -92,4 +92,4 @@ io.github.hive-agi/hive-di {:git/tag "v0.1.0" :git/sha "..."}
 
 ## License
 
-AGPL-3.0-or-later
+MIT + No Capture License 1.1 (source-available, not OSI open source); see [LICENSE](LICENSE).
